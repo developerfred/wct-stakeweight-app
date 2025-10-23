@@ -1,0 +1,45 @@
+{
+  "name": "wct-stakeweight-app",
+  "version": "1.0.0",
+  "description": "Farcaster & Telegram Mini App for WalletConnect Stake Weight management",
+  "type": "module",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "type-check": "tsc --noEmit"
+  },
+  "dependencies": {
+    "@coinbase/onchainkit": "^0.38.18",
+    "@farcaster/miniapp-sdk": "^0.1.8",
+    "@farcaster/miniapp-wagmi-connector": "^1.0.0",
+    "@tanstack/react-query": "^5.84.1",
+    "@reown/appkit": "^1.8.11",
+    "wagmi": "^2.4.0",
+    "viem": "^2.7.0",
+    "next": "14.0.0",
+    "react": "^18.0.0",
+    "react-dom": "^18.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.0.0",
+    "@types/react": "^18.0.0",
+    "@types/react-dom": "^18.0.0",
+    "@types/node": "^20.0.0",
+    "eslint": "^8.0.0",
+    "eslint-config-next": "14.0.0"
+  },
+  "keywords": [
+    "farcaster",
+    "telegram",
+    "mini-app",
+    "staking",
+    "walletconnect",
+    "web3",
+    "ethereum",
+    "defi"
+  ],
+  "author": "Your Name",
+  "license": "MIT"
+}
